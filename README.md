@@ -1,6 +1,6 @@
 <h1 align="center">PQGAN: Product-Quantised Image Representation<br>for High-Quality Image Synthesis</h1>
 
-<h3 align="center">Denis Zavadski &nbsp;·&nbsp; Nikita Philip Tatsch &nbsp;·&nbsp; Carsten Rother</h3>
+<h3 align="center"><a href="https://sipirius.github.io/">Denis Zavadski</a> &nbsp;·&nbsp; Nikita Philip Tatsch &nbsp;·&nbsp; Carsten Rother</h3>
 
 <div align="center">
 
