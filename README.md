@@ -1,14 +1,20 @@
 <h1 align="center">PQGAN: Product-Quantised Image Representation<br>for High-Quality Image Synthesis</h1>
 
-<h3 align="center"><a href="https://sipirius.github.io/">Denis Zavadski</a> &nbsp;·&nbsp; Nikita Philip Tatsch &nbsp;·&nbsp; Carsten Rother</h3>
+<h3 align="center"><a href="https://sipirius.github.io/">Denis Zavadski</a> &nbsp;·&nbsp; Nikita Philip Tatsch &nbsp;·&nbsp; <a href="https://hci.iwr.uni-heidelberg.de/vislearn/people/carsten-rother/">Carsten Rother</a></h3>
 
 <div align="center">
 
-[![ICLR 2026](https://img.shields.io/badge/ICLR_2026-Paper-blue)](https://openreview.net/forum?id=D8oqcochgq)
-[![arXiv](https://img.shields.io/badge/arXiv-2510.03191-b31b1b)](https://arxiv.org/abs/2510.03191)
-[![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Weights-yellow)](https://huggingface.co/CVL-Heidelberg/PQGAN)
+[![Paper](https://img.shields.io/badge/OpenReview-Paper-8c1b13?logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxwYXRoIGQ9Ik0xNSAySDZhMiAyIDAgMCAwLTIgMnYxNmEyIDIgMCAwIDAgMiAyaDEyYTIgMiAwIDAgMCAyLTJWN1oiLz48cGF0aCBkPSJNMTQgMnY0YTIgMiAwIDAgMCAyIDJoNCIvPjxwYXRoIGQ9Ik0xMCA5SDgiLz48cGF0aCBkPSJNMTYgMTNIOCIvPjxwYXRoIGQ9Ik0xNiAxN0g4Ii8%2BPC9zdmc%2B)](https://openreview.net/forum?id=D8oqcochgq)
+[![arXiv](https://img.shields.io/badge/arXiv-2510.03191-b31b1b?logo=arxiv&logoColor=white)](https://arxiv.org/abs/2510.03191)
+[![Weights](https://img.shields.io/badge/Hugging%20Face-Weights-ffd21e?logo=huggingface&logoColor=black)](https://huggingface.co/CVL-Heidelberg/PQGAN)
 
 </div>
+
+<p align="center">
+  <img src="assets/teaser.webp" alt="Reconstructions of three images by PQGAN with F = 8 and F = 16 and by the Stable Diffusion 2.1 VAE" width="100%">
+  <br>
+  <sub>Reconstructions by PQGAN (F = 8 and F = 16) and by the Stable Diffusion 2.1 VAE (F = 8). Even with 16× downsampling, PQGAN keeps fine texture, faces and lettering that the SD 2.1 VAE blurs.</sub>
+</p>
 
 ---
 
